@@ -8,7 +8,7 @@ This page doesn't include how to fork and open pull requests. Just ask copilot i
 
 ## Step 1: Set up Qt Linguist
 
-If you already have Qt Creator installed, then you probably already have Qt Linguist installed together.
+If you already have Qt Creator installed, then you probably have Qt Linguist installed together.
 
 If that's not the case, you can get it from here: [Qt Linguist](https://download.qt.io/linguist_releases/)
 
